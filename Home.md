@@ -79,7 +79,7 @@ We also need to open a channel to kesch.cscs.ch since *field_extra* (the tool th
 
 
 ```python
-connection.open_channel(config.KESCH_ADRESS,config.USERNAME)
+connection.open_channel(config.KESCH_ADRESS,config.USERNAME,config.PASSWORD)
 ```
 
 ##  2. Retrieving COSMO data
