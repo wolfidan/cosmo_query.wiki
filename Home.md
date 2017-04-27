@@ -1,7 +1,7 @@
 ***
 # Description
 
-COSMO_query is a set of routines to automatically download COSMO data from the CSCS servers for specific regions, dates, resolutions (COSMO-1, COSMO-2 or COSMO-7) and simulation modes (analysis or forecast) as well as to extract data profiles at *fixed altitude levels*, *fixed latitude*, *longitude* and to interpolate COSMO data along *radar RHI and PPI scans*. 
+**cosmo_query** is a set of routines to automatically download COSMO data from the CSCS servers for specific regions, dates, resolutions (COSMO-1, COSMO-2 or COSMO-7) and simulation modes (analysis or forecast) as well as to extract data profiles at *fixed altitude levels*, *fixed latitude*, *longitude* and to interpolate COSMO data along *radar RHI and PPI scans*. 
 
 These routines require only few dependencies that you should most likely already have installed on your system (*numpy*, *scipy*, *pyproj* and *netCDF4*)
 
