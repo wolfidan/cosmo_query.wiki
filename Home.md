@@ -1,4 +1,43 @@
-# COSMO_query example
+***
+# Description
+
+COSMO_query is a set of routines to automatically download COSMO data from the CSCS servers for specific regions, dates, resolutions (COSMO-1, COSMO-2 or COSMO-7) and simulation modes (analysis or forecast) as well as to extract data profiles at fixed altitude levels, fixed latitude, longitude and to interpolate COSMO data along radar RHI and PPI scans. These routines require only few dependencies that you should most likely already have installed on your system (*numpy*, *scipy*, *pyproj* and *netCDF4*)
+
+
+
+***
+# Installation
+
+You can simply clone the library by using
+
+```
+git clone git@gitlab.epfl.ch:wolfensb/cosmo_query.git
+
+```
+Alternatively you can download the compressed folder under the Files tab of the GitHub project.
+
+Then cd to the downloaded folder, make sure that you are in the same directory as *setup.py* and install the library with
+
+```
+sudo python3 setup.py install
+
+```
+or
+```
+sudo python setup.py install
+
+```
+depending if you are using *python2.7* or *python3*.
+
+All dependencies should be installed automatically. In case they are still missing you will need to install them manually
+
+```
+sudo pip install netCDF4 numpy scipy pyproj 
+
+```
+
+
+# Using the module
 
 General imports
 
