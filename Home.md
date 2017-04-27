@@ -1,3 +1,4 @@
+# COSMO_query example
 
 General imports
 
@@ -17,7 +18,7 @@ from COSMO_query import save_netcdf, load_netcdf
 from COSMO_query import extract, coords_profile
 ```
 
-# 1. Establishing connection with CSCS servers
+## 1. Establishing connection with CSCS servers
 
 First step is to establish a connection to CSCS servers, this connection can then be used to retrieved COSMO data
 
@@ -40,7 +41,7 @@ We also need to open a channel to kesch.cscs.ch since *field_extra* (the tool th
 connection.open_channel(config.KESCH_ADRESS,config.USERNAME)
 ```
 
-#  2. Retrieving COSMO data
+##  2. Retrieving COSMO data
 
 Now that the connection is setup we can create a Query instance
 
@@ -120,7 +121,7 @@ To know which variables are in the file, you can either check the file logs in y
 print(query.get_available_vars(date = '2016-05-31 12:30', model_res = 'fine', mode = 'analysis'))
 ```
 
-#  3. Saving/Loading data
+## 3. Saving/Loading data
 
 We can save this data to a netcdf
 
@@ -136,7 +137,7 @@ And load it again from this file
 data = load_netcdf('myfile.nc')
 ```
 
-#  4. Extracting profiles
+##  4. Extracting profiles
 
  We can then use this data to extract a profile, here are some examples
 
