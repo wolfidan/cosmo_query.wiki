@@ -114,7 +114,7 @@ data = query.retrieve_data(variables, date, model_res = 'fine',
     
 
 
-To know which variables are in the file, you can either check the file logs in your path_to_library/cosmo_info/file_logs/ folder or you can use the function *get_available_vars*
+To know which variables are in the file, you can either check the file logs in your *"path_to_library"/cosmo_info/file_logs/* folder or you can use the function *get_available_vars*
 
 
 ```python
