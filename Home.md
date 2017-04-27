@@ -674,5 +674,5 @@ plt.ylabel('Range [m]')
 
 
 
-![png](/imgs/output_48_1.png)
+![png](https://github.com/wolfidan/cosmo_query/blob/master/cosmo_query/imgs/output_48_1.png)
 
