@@ -543,7 +543,7 @@ plt.ylabel('Range [m]')
 
 
 
-![png](output_42_1.png)
+![png](https://github.com/wolfidan/cosmo_query/blob/master/cosmo_query/imgs/output_42_1.png)
 
 
 Missing areas (white pixels) correspond to areas with total beam blockage
@@ -565,7 +565,7 @@ plt.ylabel('Range [m]')
 
 
 
-![png](output_44_1.png)
+![png](https://github.com/wolfidan/cosmo_query/blob/master/cosmo_query/imgs/output_44_1.png)
 
 
 Note that the COSMO DEM is quite imprecise, so the topography of COSMO might be higher than the real topography...for example real altitude of this point
