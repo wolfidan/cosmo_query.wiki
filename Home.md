@@ -54,9 +54,9 @@ Specific imports
 
 
 ```python
-from COSMO_query import config, SSH, Query
-from COSMO_query import save_netcdf, load_netcdf
-from COSMO_query import extract, coords_profile
+from cosmo_query import config, SSH, Query
+from cosmo_query import save_netcdf, load_netcdf
+from cosmo_query import extract, coords_profile
 ```
 
 ## 1. Establishing connection with CSCS servers
