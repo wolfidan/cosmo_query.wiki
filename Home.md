@@ -185,7 +185,7 @@ data = load_netcdf('myfile.nc')
 
 ### 4.1 Profile at fixed vertical levels (altitudes)
 
-Here we get the temperature at 2000 and 3000 m
+Here we get the temperature at 2000 and 4000 m
 
 
 ```python
