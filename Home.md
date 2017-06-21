@@ -3,7 +3,8 @@
 
 **cosmo_query** is a set of routines to automatically download COSMO data from the CSCS servers for specific regions, dates, resolutions (COSMO-1, COSMO-2 or COSMO-7) and simulation modes (analysis or forecast) as well as to extract data profiles at *fixed altitude levels*, *fixed latitude*, *longitude* and to interpolate COSMO data along *radar RHI and PPI scans*. 
 
-These routines require only few dependencies that you should most likely already have installed on your system (*numpy*, *scipy*, *pyproj*, *netCDF4* and *paramiko*)
+These routines require only few dependencies that you should most likely already have installed on your system (*numpy*, *scipy*, *pyproj*, *netCDF4*, *h5py* and
+ *paramiko*)
 
 
 
@@ -55,7 +56,7 @@ Specific imports
 
 ```python
 from cosmo_query import config, SSH, Query
-from cosmo_query import save_netcdf, load_netcdf
+from cosmo_query import save_netcdf, load_netcdf, save_hdf5, load_hdf5
 from cosmo_query import extract, coords_profile
 ```
 
@@ -718,3 +719,11 @@ plt.ylabel('Range [m]')
 
 ![png](https://github.com/wolfidan/cosmo_query/blob/master/cosmo_query/imgs/output_48_1.png)
 
+### Saving and loading profiles
+
+It is possible to save extracted profiles to the disk and to load them with the _save_hdf5_ and the _load_hdf5_ functions
+
+```python
+save_hdf5(rhi_T,'rhi_profile.hdf5')
+rhi_T = load_hdf5('rhi_profile.hdf5')
+```
